@@ -1,8 +1,6 @@
-words = input().split()
-target = input()
-count = 0
-for i in range(len(words)):
-    if words[i] == target:
-        count+=1
+num = list(map(int,input().split(',')))
+count=0
+for i in range(len(num)):
+    if num[i]>0:
+        count += 1
 print(count)
-    
