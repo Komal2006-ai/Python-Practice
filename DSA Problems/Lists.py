@@ -1,4 +1,8 @@
 words = input().split()
-start = int(input())
-stop = int(input())
-print(words[start:stop])
+target = input()
+count = 0
+for i in range(len(words)):
+    if words[i] == target:
+        count+=1
+print(count)
+    
