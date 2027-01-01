@@ -3,9 +3,9 @@ class Account:
         self.balance = bal
         self.acc_no = acc
         
-    def debit(self,amount):
-        self.balance -= amount
-        print("Rs.", amount, "was debited")
+    def debit(self,amt):
+        self.balance -= amt
+        print("Rs.", amt, "was debited")
         print("Total balance: ",self.get_balance())
         
     def credit(self,amount):
